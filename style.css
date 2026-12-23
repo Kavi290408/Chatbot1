@@ -1,0 +1,23 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+
+#messages {
+  list-style: none;
+  padding: 10px;
+  height: 350px;
+  overflow-y: auto;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+#messages li { margin-bottom: 8px; overflow-wrap: anywhere; }
+
+#form { display: flex; gap: 8px; }
+
+#input { flex: 1; padding: 8px; }
+
+button { padding: 8px 16px; }
